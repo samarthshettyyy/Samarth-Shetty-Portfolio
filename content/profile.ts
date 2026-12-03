@@ -13,9 +13,12 @@ export const profile = {
   intro:
     "AI and Data Science graduate building LLM applications in Python: retrieval-augmented code review and document extraction with vision models and OCR. Internship experience in predictive maintenance and noisy time-series data, with a focus on backend services and API integration.",
   about: [
-    "I build practical AI applications end to end: retrieval pipelines, model-backed APIs and the interfaces people use to review their output.",
-    "My project work covers retrieval-augmented generation with CodeBERT, ChromaDB and BM25, and document intelligence with vision LLMs and OCR plus human review. At Commtel Networks I worked on an AI code-review proof of concept and on predictive maintenance for networking devices.",
-  ],
+  "I'm an Artificial Intelligence and Data Science graduate with hands-on industry experience as an AI/ML Intern at Commtel Networks, where I contributed to machine learning solutions, predictive maintenance, anomaly detection, and data-driven engineering workflows.",
+
+  "I'm passionate about building intelligent applications at the intersection of Machine Learning, Generative AI, and Software Engineering. My work spans LLM-powered applications, RAG pipelines, open-source model fine-tuning using LoRA/QLoRA, and end-to-end AI solutions.",
+
+  "I enjoy experimenting with emerging technologies, understanding how systems work under the hood, and engineering solutions that go beyond prototypes. I'm currently exploring opportunities in AI Engineering, Machine Learning, Generative AI and Data Engineering."
+],
 };
 
 export const education = {
