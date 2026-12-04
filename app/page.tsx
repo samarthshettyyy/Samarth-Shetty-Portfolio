@@ -69,7 +69,6 @@ export default function Home() {
                 <Link href={`/projects/${p.slug}`} className="after:absolute after:inset-0">{p.name}</Link>
               </h3>
               <p className="text-muted">{p.overview}</p>
-              {p.metrics && <p className="font-mono text-sm">Retrieval: {p.metrics.map((m) => `${m.label} ${m.value}`).join(" · ")}</p>}
               <div className="mt-auto"><Tags items={p.tech} /></div>
               <div className="relative z-10 flex flex-wrap items-center gap-4">
                 <p aria-hidden className="flex items-center gap-2 text-sm text-accent">View details<ArrowRight size={15} className="transition-transform group-hover:translate-x-1" /></p>
